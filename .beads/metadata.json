@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "roamdrv",
+  "project_id": "d3c0fc88-7564-4efe-9d7d-cbf8bc3ff089"
+}
